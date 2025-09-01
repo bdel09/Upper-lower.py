@@ -1,4 +1,4 @@
-#Name: Benjmamin Del Barrio
+#Name: Benjamin Del Barrio
 #Email: Benjamin.delbarrio31@myhunter.cuny.edu
 
 mess = input("Enter:")
